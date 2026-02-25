@@ -1,0 +1,10 @@
+Flask==2.3.2
+Flask-CORS==4.0.0
+face-recognition
+cmake
+dlib
+git+https://github.com/ageitgey/face_recognition_models
+opencv-python==4.8.0.74
+numpy
+pandas
+Pillow==10.0.0
